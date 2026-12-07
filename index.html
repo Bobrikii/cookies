@@ -4,11 +4,15 @@
   <meta charset="utf-8">
   <title>Установка cookie student</title>
 
+  <!-- Вариант 1: META-тег (современные браузеры игнорируют) -->
+  <meta http-equiv="Set-Cookie"
+        content="student=Sokolova; expires=Fri, 31 Dec 2027 23:59:59 GMT; path=/">
+
+  <!-- Вариант 2: JavaScript (работает) -->
   <script>
     var d = new Date();
     d.setTime(d.getTime() + 7 * 24 * 60 * 60 * 1000);
-    document.cookie = "student=Sokolova; expires=" + d.toUTCString() +
-                      "; path=/wwwtest/25ip1b/sokolova/";
+    document.cookie = "student=Sokolova; expires=" + d.toUTCString() + "; path=/";
   </script>
 </head>
 <body>
